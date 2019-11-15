@@ -12,4 +12,9 @@ j.mp/ml-pipe-chris
 
 3. what-if tool
 
-https://cloud.google.com/sdk/install?hl=ko
+https://cloud.google.com/sdk/install?hl=ko 
+
+
+4. nnictl 
+
+https://github.com/Microsoft/nni/wiki/Tutorial-of-The-Command-Tool-NNICTL 
