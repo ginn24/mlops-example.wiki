@@ -6,3 +6,5 @@ j.mp/ml-pipe-wit
 j.mp/ml-pipe-chris  
 
 3. what-if tool
+
+https://cloud.google.com/sdk/install?hl=ko
