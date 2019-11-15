@@ -3,4 +3,6 @@ Welcome to the mlops-example wiki!
 
 2. 
 j.mp/ml-pipe-wit
-j.mp/ml-pipe-chris 
+j.mp/ml-pipe-chris  
+
+3. what-if tool
